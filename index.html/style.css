@@ -1,0 +1,27 @@
+body
+{
+    background-color: cadetblue;
+}
+div{
+    background-color: blue;
+    border: solid 2px black;
+    width: 25em;
+    min-height: 50px;
+    float: left;
+    margin-right: 10px;
+    margin-bottom: 20px;
+}
+#history {
+    background-color: rgb(0, 255, 4);
+    border: 2px solid black;
+    width: 250px;
+    
+    clear: left;
+    padding: 20px;
+
+}
+#history ul {
+    /* Убираем стандартные отступы, которые всё ломают */
+    margin: 0;
+    padding: 0;
+}
